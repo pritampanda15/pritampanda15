@@ -14,9 +14,9 @@
 <!-- ═══════════════════ KINETIC TYPING TELEMETRY (APPLE ADAPTIVE) ═══════════════════ -->
 <a href="https://profiles.stanford.edu/pritam-panda">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0A84FF&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%28Biomni+%2B+Antigravity%29+%E2%80%A2+AutoHarness+Eval+Loops;Scaled+Active+Learning+Across+2.5B%2B+Molecules+%E2%86%92+Phase+II+Clinical+Trials">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0071E3&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%28Biomni+%2B+Antigravity%29+%E2%80%A2+AutoHarness+Eval+Loops;Scaled+Active+Learning+Across+2.5B%2B+Molecules+%E2%86%92+Phase+II+Clinical+Trials">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0071E3&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%28Biomni+%2B+Antigravity%29+%E2%80%A2+AutoHarness+Eval+Loops;Scaled+Active+Learning+Across+2.5B%2B+Molecules+%E2%86%92+Phase+II+Clinical+Trials" alt="Animated role and research highlights"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0A84FF&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Pure-Rust+%26+WASM+Drug+Discovery+Stack+%28RustFEP+%E2%80%A2+Kekul%C3%A9+%E2%80%A2+RustWater+%E2%80%A2+PandaROCS%29;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%E2%80%A2+AutoHarness+Evals+%E2%80%A2+PandaRAG+%E2%80%A2+BioGrace">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0071E3&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Pure-Rust+%26+WASM+Drug+Discovery+Stack+%28RustFEP+%E2%80%A2+Kekul%C3%A9+%E2%80%A2+RustWater+%E2%80%A2+PandaROCS%29;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%E2%80%A2+AutoHarness+Evals+%E2%80%A2+PandaRAG+%E2%80%A2+BioGrace">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2600&pause=950&color=0071E3&center=true&vCenter=true&width=960&lines=Postdoctoral+Scholar+%40+Stanford+Medicine+%E2%80%A2+AI+for+Molecular+Discovery;Pure-Rust+%26+WASM+Drug+Discovery+Stack+%28RustFEP+%E2%80%A2+Kekul%C3%A9+%E2%80%A2+RustWater+%E2%80%A2+PandaROCS%29;Protein+Foundation+Models+%28AF3+%2F+Boltz-2%29+%E2%80%A2+SE%283%29+GNNs+%E2%80%A2+Alchemical+FEP;%231+Independent+%282nd+Overall%29+%E2%80%A2+OpenADMET%2FASAP+Alchemistry+2027+Blind+Challenge;2%2C000%2B+Agentic+Bio-AI+Skills+%E2%80%A2+AutoHarness+Evals+%E2%80%A2+PandaRAG+%E2%80%A2+BioGrace" alt="Animated role and research highlights"/>
   </picture>
 </a>
 
@@ -61,7 +61,7 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
 - **Translational Scale:** Scaled closed-loop active learning across **2.5B+ molecules** (AutoDock-GPU, Glide, Boltz-2, ADMET) to advance a **DoD/DARPA** therapeutic program into **Phase II clinical trials**, cutting wet-lab testing by **60%** and helping secure **$8M+** in research funding.
 - **Blind Benchmark Leadership:** Ranked **#1 independent participant (2nd overall)** in the **OpenADMET/ASAP Alchemistry 2027 Blind RBFE Challenge** (OpenFE, τ = 0.48, ρ = 0.66) and competed across **1,648 teams** in the **Arc Institute Virtual Cell Challenge 2026** (blind zero-shot CRISPRi across 900 knockdowns).
 - **Agentic Scientific Engineering:** Built & deployed **2,000+ Claude/Gemini agentic bio-skills** (**Biomni + Antigravity**) automating AlphaFold2/3, FEP, MD, R-group design, and clinical workflows — backed by **AutoHarness** automated regression eval loops.
-- **Scholarship & Open Source:** Creator of **15 open-source tools (PandaVerse)**; author of **89 Q1 papers** (*Science Advances*, *Nature Medicine*, *Cell Death & Disease*, *ACS Omega*, *Leukemia*; **6,560+ citations**, **h-index 49**, **i10-index 105**) and co-inventor on **1 U.S. patent application** (`US20250339544A1`).
+- **Scholarship & Open Source:** Creator of **25+ open-source scientific tools** spanning the **PandaVerse** Python/CUDA ecosystem and a pure-**Rust + WebAssembly** computational chemistry stack (`RustFEP`, `Kekulé`, `RustWater`, `PandaROCS`, `RustAtomMap`, `BioGrace`, `PandaRAG`, `GMXgrace`); author of **89 Q1 papers** (*Science Advances*, *Nature Medicine*, *Cell Death & Disease*, *ACS Omega*, *Leukemia*; **6,560+ citations**, **h-index 49**, **i10-index 105**) and co-inventor on **1 U.S. patent application** (`US20250339544A1`).
 
 <div align="center">
 
@@ -123,22 +123,12 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
   </picture>
 </div>
 
-## Flagship Open-Source Ecosystem · PandaVerse & Agentic Bio-AI
+## Open-Source Ecosystem · PandaVerse, Rust × WASM Physics & Scientific AI
+
+### Structural Biology & Molecular Discovery (PandaVerse)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/pritampanda15/PandaDock">
-          <img src="https://raw.githubusercontent.com/pritampanda15/PandaDock/main/PandaDock.png" alt="PandaDock logo" width="38" height="38" align="absmiddle"/>&nbsp;&nbsp;PandaDock
-        </a>
-      </h3>
-      <p><b>GPU-Accelerated Physics + SE(3) GNN Molecular Docking</b> — flexible-ligand docking with an SE(3)-equivariant GNN trained on 741k complexes, rich interaction reports, and desktop/GUI support.</p>
-      <p><b>Signal:</b> Pearson <code>R = 0.88</code> on PDBbind refined set · <code>8.5–35×</code> CUDA speedup.</p>
-      <a href="https://github.com/pritampanda15/PandaDock/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaDock?style=flat-square&color=f59e0b" alt="PandaDock stars"></a>
-      <a href="https://github.com/pritampanda15/PandaDock/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/PandaDock?style=flat-square&color=06b6d4" alt="PandaDock forks"></a>
-      <a href="https://github.com/pritampanda15/PandaDock"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaDock?style=flat-square&color=8b5cf6" alt="PandaDock last commit"></a>
-    </td>
     <td width="50%" valign="top">
       <h3>
         <a href="https://github.com/pritampanda15/PandaMap">
@@ -149,33 +139,45 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
       <p><b>Signal:</b> Zero-friction structural interaction profiling adopted across drug design pipelines.</p>
       <a href="https://github.com/pritampanda15/PandaMap/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaMap?style=flat-square&color=f59e0b" alt="PandaMap stars"></a>
       <a href="https://github.com/pritampanda15/PandaMap/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/PandaMap?style=flat-square&color=06b6d4" alt="PandaMap forks"></a>
-      <a href="https://github.com/pritampanda15/PandaMap"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaMap?style=flat-square&color=8b5cf6" alt="PandaMap last commit"></a>
+      <a href="https://www.biorxiv.org/content/10.64898/2026.08.06.743421v1"><img src="https://img.shields.io/badge/bioRxiv-Preprint-0071E3?style=flat-square" alt="PandaMap bioRxiv"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/PandaDock">
+          <img src="https://raw.githubusercontent.com/pritampanda15/PandaDock/main/PandaDock.png" alt="PandaDock logo" width="38" height="38" align="absmiddle"/>&nbsp;&nbsp;PandaDock
+        </a>
+      </h3>
+      <p><b>GPU-Accelerated Physics + SE(3) GNN Molecular Docking</b> — flexible-ligand docking with an SE(3)-equivariant GNN trained on 741k complexes, rich interaction reports, and desktop/GUI support.</p>
+      <p><b>Signal:</b> Pearson <code>R = 0.88</code> on PDBbind refined set · <code>8.5–35×</code> CUDA speedup.</p>
+      <a href="https://github.com/pritampanda15/PandaDock/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaDock?style=flat-square&color=f59e0b" alt="PandaDock stars"></a>
+      <a href="https://github.com/pritampanda15/PandaDock/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/PandaDock?style=flat-square&color=06b6d4" alt="PandaDock forks"></a>
+      <a href="https://www.biorxiv.org/content/10.64898/2026.08.19.745667v1"><img src="https://img.shields.io/badge/bioRxiv-Preprint-0071E3?style=flat-square" alt="PandaDock bioRxiv"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/pritampanda15/autoharness">
-          <img src="https://raw.githubusercontent.com/pritampanda15/autoharness/main/assets/logo.svg" alt="AutoHarness logo" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;AutoHarness
-        </a>
-      </h3>
-      <p><b>Autonomous Agent Harness Evaluation Loop</b> — continuously evaluates system prompts, tools, context, and model settings; grades every trial, diffs against last known-good runs, and blocks regressions.</p>
-      <p><b>Signal:</b> Built for reliable, eval-driven scientific and engineering AI agents.</p>
-      <a href="https://github.com/pritampanda15/autoharness/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/autoharness?style=flat-square&color=f59e0b" alt="AutoHarness stars"></a>
-      <a href="https://github.com/pritampanda15/autoharness"><img src="https://img.shields.io/github/last-commit/pritampanda15/autoharness?style=flat-square&color=10b981" alt="AutoHarness last commit"></a>
-      <img src="https://img.shields.io/badge/Agent_Evals-Python-7C3AED?style=flat-square" alt="Agent Evals">
-    </td>
-    <td width="50%" valign="top">
-      <h3>
         <a href="https://github.com/pritampanda15/PandaPPI">
-          <img src="https://raw.githubusercontent.com/pritampanda15/PandaPPI/main/docs/banner.svg" alt="PandaPPI logo" height="38" align="absmiddle"/>
+          <img src="https://raw.githubusercontent.com/pritampanda15/PandaPPI/main/docs/banner.svg" alt="PandaPPI logo" height="36" align="absmiddle"/>
         </a>
       </h3>
-      <p><b>Macromolecular Interface Mapper</b> — comprehensive profiling and visualization of protein–protein, protein–nucleic acid, and antigen–antibody binding interfaces.</p>
+      <p><b>Macromolecular Interface Mapper</b> — comprehensive profiling and visualization of protein–protein, peptide, protein–nucleic acid, and antigen–antibody binding interfaces.</p>
       <p><b>Signal:</b> Extends PandaMap precision to biologics, antibodies, and nucleic acid complexes.</p>
       <a href="https://github.com/pritampanda15/PandaPPI/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaPPI?style=flat-square&color=f59e0b" alt="PandaPPI stars"></a>
       <a href="https://github.com/pritampanda15/PandaPPI/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/PandaPPI?style=flat-square&color=06b6d4" alt="PandaPPI forks"></a>
-      <a href="https://github.com/pritampanda15/PandaPPI"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaPPI?style=flat-square&color=8b5cf6" alt="PandaPPI last commit"></a>
+      <a href="https://pypi.org/project/pandappi/"><img src="https://img.shields.io/badge/PyPI-pandappi-248A3D?style=flat-square" alt="PandaPPI PyPI"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/PandaProtein">
+          <img src="https://raw.githubusercontent.com/pritampanda15/PandaProtein/main/assets/pandaprotein_logo.png" alt="PandaProtein logo" width="38" height="38" align="absmiddle"/>&nbsp;&nbsp;PandaProtein
+        </a>
+      </h3>
+      <p><b>Deep Protein Preparation &amp; Crystallographic Workbench</b> — end-to-end structure preparation, loop/protonation curation, and ion-channel profiling for MD and docking.</p>
+      <p><b>Signal:</b> Reproducible receptor curation with interactive web studio.</p>
+      <a href="https://github.com/pritampanda15/PandaProtein/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaProtein?style=flat-square&color=f59e0b" alt="PandaProtein stars"></a>
+      <a href="https://pritampanda15.github.io/PandaProtein/"><img src="https://img.shields.io/badge/Live_App-Web_Workbench-0071E3?style=flat-square" alt="PandaProtein Live App"></a>
+      <a href="https://github.com/pritampanda15/PandaProtein"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaProtein?style=flat-square&color=8b5cf6" alt="PandaProtein last commit"></a>
     </td>
   </tr>
   <tr>
@@ -188,34 +190,126 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
       <p><b>Unified High-Performance Bio-Sequence Library</b> — vectorized 2-bit/ordinal Python toolkit unifying genomics, proteomics, structural biology, and drug design.</p>
       <p><b>Signal:</b> Up to <code>35.8×</code> faster GC &amp; <code>32.3×</code> faster translation vs. Biopython on 100k sequences.</p>
       <a href="https://github.com/pritampanda15/Seqcore/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/Seqcore?style=flat-square&color=f59e0b" alt="Seqcore stars"></a>
-      <a href="https://github.com/pritampanda15/Seqcore/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/Seqcore?style=flat-square&color=06b6d4" alt="Seqcore forks"></a>
+      <a href="https://pypi.org/project/seqcore/"><img src="https://img.shields.io/badge/PyPI-seqcore-248A3D?style=flat-square" alt="Seqcore PyPI"></a>
       <a href="https://github.com/pritampanda15/Seqcore"><img src="https://img.shields.io/github/last-commit/pritampanda15/Seqcore?style=flat-square&color=8b5cf6" alt="Seqcore last commit"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pritampanda15/AtomicDockExplain">AtomicDockExplain</a> &amp; <a href="https://github.com/pritampanda15/sair-explorer">SAIR Explorer</a></h3>
-      <p><b>Explainable Docking + 5.2M Boltz-1x DuckDB Explorer</b> — post-docking atom-level energy attribution paired with fast protein/IC50/3D structure exploration over the SandboxAQ SAIR dataset.</p>
+      <h3><a href="https://github.com/pritampanda15/AtomicDockExplain">AtomicDockExplain</a> &amp; <a href="https://github.com/pritampanda15/SAIR-Explorer">SAIR-Explorer</a></h3>
+      <p><b>Explainable Docking + 5.2M Boltz-1x DuckDB Explorer</b> — post-docking atom-level energy attribution paired with fast protein/IC50/3D structure exploration over SandboxAQ SAIR.</p>
       <p><b>Signal:</b> Bridges deep-learning structure predictions with interpretable medicinal chemistry.</p>
       <a href="https://github.com/pritampanda15/AtomicDockExplain/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/AtomicDockExplain?style=flat-square&color=f59e0b" alt="AtomicDockExplain stars"></a>
-      <a href="https://github.com/pritampanda15/sair-explorer"><img src="https://img.shields.io/badge/SAIR-5.2M_Boltz--1x-06b6d4?style=flat-square" alt="SAIR Explorer"></a>
+      <a href="https://github.com/pritampanda15/SAIR-Explorer"><img src="https://img.shields.io/badge/SAIR-5.2M_Boltz--1x-06b6d4?style=flat-square" alt="SAIR Explorer"></a>
       <a href="https://github.com/pritampanda15/AtomicDockExplain"><img src="https://img.shields.io/github/last-commit/pritampanda15/AtomicDockExplain?style=flat-square&color=8b5cf6" alt="AtomicDockExplain last commit"></a>
     </td>
   </tr>
 </table>
 
+### Pure-Rust × WebAssembly Computational Chemistry Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/Kekule">
+          <img src="https://raw.githubusercontent.com/pritampanda15/Kekule/main/assets/kekule-logo.png" alt="Kekulé logo" width="38" height="38" align="absmiddle"/>&nbsp;&nbsp;Kekulé
+        </a>
+      </h3>
+      <p><b>Clean-Room Rust CHARMM36 Ligand Parameterization Engine</b> — 7-stage parameterization pipeline, closed-loop QM torsion refiner, CLI, Python bindings, and live browser WASM studio.</p>
+      <a href="https://pritampanda15.github.io/Kekule/"><img src="https://img.shields.io/badge/Live_WASM-Interactive_App-0071E3?style=flat-square" alt="Kekule WASM App"></a>
+      <img src="https://img.shields.io/badge/Rust-WASM-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust WASM">
+      <a href="https://github.com/pritampanda15/Kekule/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/Kekule?style=flat-square&color=f59e0b" alt="Kekule stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pritampanda15/RustWater">RustWater</a></h3>
+      <p><b>Binding-Site Hydration Thermodynamics Engine (Open-Source WaterMap / GIST)</b> — single-binary Rust hydration-site free-energy solver with an interactive 3D WebGL drug-design workbench.</p>
+      <a href="https://pritampanda15.github.io/RustWater/"><img src="https://img.shields.io/badge/Live_3D-WebGL_Demo-0071E3?style=flat-square" alt="RustWater 3D Demo"></a>
+      <img src="https://img.shields.io/badge/Rust-WebGL-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust WebGL">
+      <a href="https://github.com/pritampanda15/RustWater"><img src="https://img.shields.io/github/last-commit/pritampanda15/RustWater?style=flat-square&color=8b5cf6" alt="RustWater last commit"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pritampanda15/PandaROCS">PandaROCS</a></h3>
+      <p><b>3D Gaussian Shape, Pharmacophore &amp; Potency Virtual Screener</b> — workstation-scale open-source alternative to OpenEye ROCS + vROCS screening millions of 3D conformers in seconds with <code>IC50</code> / <code>pIC50</code> scoring.</p>
+      <img src="https://img.shields.io/badge/Rust-3D_Shape_%26_Potency-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust 3D Shape">
+      <a href="https://github.com/pritampanda15/PandaROCS/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaROCS?style=flat-square&color=f59e0b" alt="PandaROCS stars"></a>
+      <a href="https://github.com/pritampanda15/PandaROCS"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaROCS?style=flat-square&color=8b5cf6" alt="PandaROCS last commit"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pritampanda15/RustFEP">RustFEP</a> &amp; <a href="https://github.com/pritampanda15/RustAtomMap">RustAtomMap</a></h3>
+      <p><b>Alchemical FEP Engine + 3D McSplit MCS Atom Mapper</b> — ultra-fast Rust free-energy engine, diagnostic suite, and closed-loop adaptive controller (GROMACS, OpenMM, AMBER) paired with an interactive RBFE perturbation graph studio.</p>
+      <a href="https://pritampanda15.github.io/RustAtomMap/"><img src="https://img.shields.io/badge/Live_Studio-RustAtomMap-0071E3?style=flat-square" alt="RustAtomMap Studio"></a>
+      <img src="https://img.shields.io/badge/Rust-Alchemical_FEP-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust FEP">
+      <a href="https://github.com/pritampanda15/RustFEP"><img src="https://img.shields.io/github/last-commit/pritampanda15/RustFEP?style=flat-square&color=8b5cf6" alt="RustFEP last commit"></a>
+    </td>
+  </tr>
+</table>
+
+### Scientific Plotting Studios, Agentic AI & Interactive Guides
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/BioGrace">
+          <img src="https://raw.githubusercontent.com/pritampanda15/BioGrace/main/public/favicon.svg" alt="BioGrace logo" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;BioGrace
+        </a>
+      </h3>
+      <p><b>Publication-Grade DE &amp; Single-Cell Plotter</b> — biologist's statistical test advisor, anti-barplot studio, and high-DPI figure workbench running locally in the browser.</p>
+      <a href="https://pritampanda15.github.io/BioGrace/"><img src="https://img.shields.io/badge/Live_App-BioGrace_Studio-0071E3?style=flat-square" alt="BioGrace Live App"></a>
+      <a href="https://github.com/pritampanda15/BioGrace/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/BioGrace?style=flat-square&color=f59e0b" alt="BioGrace stars"></a>
+      <a href="https://github.com/pritampanda15/BioGrace"><img src="https://img.shields.io/github/last-commit/pritampanda15/BioGrace?style=flat-square&color=8b5cf6" alt="BioGrace last commit"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/PandaRAG">
+          <img src="https://raw.githubusercontent.com/pritampanda15/PandaRAG/main/frontend/logo.png" alt="PandaRAG logo" width="38" height="38" align="absmiddle"/>&nbsp;&nbsp;PandaRAG
+        </a>
+      </h3>
+      <p><b>Glass-Box Scientific RAG Workbench</b> — toggleable hybrid BM25 + dense retrieval with RRF, graph expansion, corrective grading, and grounded citations across six biomedical research labs.</p>
+      <a href="https://github.com/pritampanda15/PandaRAG/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/PandaRAG?style=flat-square&color=f59e0b" alt="PandaRAG stars"></a>
+      <a href="https://github.com/pritampanda15/PandaRAG/network/members"><img src="https://img.shields.io/github/forks/pritampanda15/PandaRAG?style=flat-square&color=06b6d4" alt="PandaRAG forks"></a>
+      <a href="https://github.com/pritampanda15/PandaRAG"><img src="https://img.shields.io/github/last-commit/pritampanda15/PandaRAG?style=flat-square&color=8b5cf6" alt="PandaRAG last commit"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/pritampanda15/Autoharness">
+          <img src="https://raw.githubusercontent.com/pritampanda15/Autoharness/main/assets/logo.svg" alt="AutoHarness logo" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;AutoHarness
+        </a>
+      </h3>
+      <p><b>Autonomous Agent Harness Evaluation Loop</b> — continuously evaluates system prompts, tools, context, and model settings; grades every trial, diffs against last known-good runs, and blocks regressions.</p>
+      <a href="https://github.com/pritampanda15/Autoharness/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/Autoharness?style=flat-square&color=f59e0b" alt="AutoHarness stars"></a>
+      <a href="https://github.com/pritampanda15/Autoharness"><img src="https://img.shields.io/github/last-commit/pritampanda15/Autoharness?style=flat-square&color=10b981" alt="AutoHarness last commit"></a>
+      <img src="https://img.shields.io/badge/Agent_Evals-Python-7C3AED?style=flat-square" alt="Agent Evals">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pritampanda15/GMXgrace">GMXgrace</a> &amp; <a href="https://github.com/pritampanda15/Understanding-Is-All-You-Need">Understanding Is All You Need</a></h3>
+      <p><b>GROMACS Web Plotting Suite + Interactive AI Paper Guide</b> — Pyodide WebAssembly &amp; Python CLI replacement for <code>xmgrace</code>, paired with an Apple-designed interactive guide to the 5 foundational ML papers.</p>
+      <a href="https://pritampanda15.github.io/GMXgrace/"><img src="https://img.shields.io/badge/Live_WASM-GMXgrace_Studio-0071E3?style=flat-square" alt="GMXgrace Studio"></a>
+      <a href="https://pritampanda15.github.io/Understanding-Is-All-You-Need/"><img src="https://img.shields.io/badge/Live_Guide-5_Foundational_Papers-8944AB?style=flat-square" alt="Understanding Is All You Need"></a>
+      <a href="https://github.com/pritampanda15/GMXgrace/stargazers"><img src="https://img.shields.io/github/stars/pritampanda15/GMXgrace?style=flat-square&color=f59e0b" alt="GMXgrace stars"></a>
+    </td>
+  </tr>
+</table>
+
 <details>
-<summary><b>Explore More Open-Source Systems (AI-RAG · Molecular Dynamics · DFT · nf-core Pipelines)</b></summary>
+<summary><b>Explore Complete Open-Source Catalog (MGLTools Apple Silicon · nf-core · MD/DFT · iOS Apps · Utilities)</b></summary>
 <br/>
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| [**ADMET GNN-RAG**](https://github.com/pritampanda15/ADMET-Prediction-System-Graph-Neural-Networks-with-RAG) | Molecular AI + RAG | Graph Neural Network ADMET predictor paired with LLM mechanistic drug-likeness explanations |
-| [**Drug Repurposing R-GCN-RAG**](https://github.com/pritampanda15/Drug-Repurposing-Intelligence-System) | Knowledge Graphs | Relational GCN + RAG over heterogeneous biomedical graphs for explainable repurposing |
-| [**Oncology DL-RAG**](https://github.com/pritampanda15/Oncology-Drug-Response-Prediction-System_DL-RAG) | Precision Oncology | Multi-omics deep learning drug-response predictor with RAG clinical decision explanations |
-| [**Literature Intelligence**](https://github.com/pritampanda15/Literature-Intelligence) | Bio-NLP / BioBERT | Automated PubMed & bioRxiv indexing, BioBERT retrieval, and LLM synthesis for drug targets |
-| [**nf-core / moleculardocking**](https://github.com/pritampanda15/moleculardocking) | Nextflow Pipeline | High-throughput containerized virtual screening pipeline with modern receptor/ligand prep |
-| [**Molecular-Dynamics (GROMACS)**](https://github.com/pritampanda15/Molecular-Dynamics) | MD Simulation | 64★ self-explained GROMACS simulation workflows, topologies, and analysis protocols |
+| [**MGLTools 1.5.7 Studio**](https://github.com/pritampanda15/MGLtools) | Native macOS / Docking | Python 3.12 + NumPy 2.x + PySide6 + Hardware OpenGL port of PMV &amp; AutoDockTools for Apple Silicon |
+| [**nf-core / moleculardocking**](https://github.com/pritampanda15/nfcore-moleculardocking) | Nextflow Pipeline | High-throughput containerized virtual screening pipeline with modern receptor/ligand prep |
+| [**nf-core / moleculardynamics**](https://github.com/pritampanda15/nf-core-moleculardynamics) | Nextflow Pipeline | Reproducible containerized molecular dynamics simulation workflows |
+| [**Molecular-Dynamics (GROMACS)**](https://github.com/pritampanda15/Molecular-Dynamics) | MD Simulation | 66★ self-explained GROMACS simulation workflows, topologies, and analysis protocols |
+| [**GROMACS-StepWizard**](https://github.com/pritampanda15/GROMACS-StepWizard) | MD Utilities | 6★ interactive `.mdp` step and trajectory length calculator for GROMACS |
 | [**SIESTA DFT Protocols**](https://github.com/pritampanda15/Siesta) | Quantum Physics | 32★ FDF workflows for structural relaxation, PDOS, and Denchar ab-initio calculations |
-| [**SSN — Sigil Structured Notation**](https://github.com/pritampanda15/SSN-Sigil-Structured-Notation) | LLM Efficiency | Token-efficient notation cutting LLM context token overhead by 60–75% vs. JSON |
+| [**PandaCite**](https://github.com/pritampanda15/PandaCite) | Scientific Writing | Python-based reference and citation management utility |
+| [**PandaOrbit**](https://github.com/pritampanda15/PandaOrbit) | Developer Tooling | Zero-dependency local workspace constellation, live focus telemetry, and disk analyzer |
+| [**Scientific iOS Apps**](https://github.com/pritampanda15/iOS-Apps) | Swift / iOS | Native scientific iOS applications (`ChemStudioPro` &amp; `MDStepWizard`) |
+| [**Omixium Tutorial Files**](https://github.com/pritampanda15/Omixium_YouTube_Channel) | Education | 15★ notebooks, scripts, and walkthrough datasets accompanying the Omixium YouTube channel |
 
 </details>
 
@@ -247,6 +341,8 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![JAX](https://img.shields.io/badge/JAX-0F172A?style=for-the-badge&logo=google&logoColor=38BDF8)
 ![CUDA](https://img.shields.io/badge/CUDA_&_RAPIDS-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
@@ -257,8 +353,10 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
 ![AWS](https://img.shields.io/badge/AWS_HealthOmics-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=111111)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 

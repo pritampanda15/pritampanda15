@@ -86,6 +86,7 @@ def render_github_telemetry_svg(stats: dict, theme: str = "dark") -> str:
 
     lang_colors = {
         "Python": "#0A84FF" if dark else "#0071E3",
+        "Rust": "#FB923C" if dark else "#EA580C",
         "HTML": "#FF9F0A" if dark else "#D97706",
         "Jupyter Notebook": "#BF5AF2" if dark else "#8944AB",
         "TypeScript": "#40C8E0" if dark else "#007A8C",

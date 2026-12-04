@@ -76,16 +76,16 @@
     <circle cx="24" cy="28" r="5" fill="#248A3D"/>
     <text x="38" y="33.5" class="display" font-size="17.5" font-weight="700" fill="#1D1D1F" letter-spacing="-0.25">Docking, Alchemical FEP &amp; QM</text>
     <line x1="18" y1="50" x2="350" y2="50" stroke="#E5E5EA" stroke-width="1"/>
-      <rect x="18.0" y="66" width="104" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
-      <text x="70.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">PandaDock</text>
-      <rect x="129.0" y="66" width="118" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
-      <text x="188.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">OpenFE · PMX</text>
-      <rect x="254.0" y="66" width="96" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
-      <text x="302.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">GROMACS</text>
-      <rect x="18.0" y="108" width="138" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
-      <text x="87.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">AutoDock · Glide</text>
-      <rect x="166.0" y="108" width="184" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
-      <text x="258.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">MLIPs · SO3krates</text>
+      <rect x="18.0" y="66" width="96" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
+      <text x="66.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">PandaDock</text>
+      <rect x="120.0" y="66" width="136" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
+      <text x="188.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">RustFEP · OpenFE</text>
+      <rect x="262.0" y="66" width="88" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
+      <text x="306.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">GROMACS</text>
+      <rect x="18.0" y="108" width="148" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
+      <text x="92.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">Kekulé · RustWater</text>
+      <rect x="176.0" y="108" width="174" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
+      <text x="263.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">PandaROCS · MLIPs</text>
       <rect x="18.0" y="150" width="148" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
       <text x="92.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#186A2D">Psi4 · xTB · SAPT0</text>
       <rect x="173.0" y="150" width="112" height="32" rx="16" fill="#ECF9EF" stroke="#B8E6C3" stroke-width="1"/>
@@ -144,23 +144,23 @@
     <circle cx="24" cy="28" r="5" fill="#D70015"/>
     <text x="38" y="33.5" class="display" font-size="17.5" font-weight="700" fill="#1D1D1F" letter-spacing="-0.25">Scientific Apps &amp; Full-Stack</text>
     <line x1="18" y1="50" x2="350" y2="50" stroke="#E5E5EA" stroke-width="1"/>
-      <rect x="18.0" y="66" width="96" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="66.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Python · R</text>
-      <rect x="121.0" y="66" width="82" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="162.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">FastAPI</text>
-      <rect x="210.0" y="66" width="140" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="280.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Next.js · React</text>
-      <rect x="18.0" y="108" width="102" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="69.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">TypeScript</text>
-      <rect x="127.0" y="108" width="126" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="190.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Three.js · Mol*</text>
-      <rect x="260.0" y="108" width="90" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="305.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Marimo</text>
-      <rect x="18.0" y="150" width="140" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="88.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Streamlit · Plotly</text>
-      <rect x="165.0" y="150" width="116" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="223.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Jupyter · Bash</text>
-      <rect x="288.0" y="150" width="62" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
-      <text x="319.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Nsight</text>
+      <rect x="18.0" y="66" width="104" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="70.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Rust · WASM</text>
+      <rect x="129.0" y="66" width="94" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="176.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Python · R</text>
+      <rect x="230.0" y="66" width="120" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="290.0" y="86.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">TypeScript</text>
+      <rect x="18.0" y="108" width="124" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="80.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Next.js · React</text>
+      <rect x="148.0" y="108" width="128" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="212.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">WebGL · Three.js</text>
+      <rect x="282.0" y="108" width="68" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="316.0" y="128.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">FastAPI</text>
+      <rect x="18.0" y="150" width="96" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="66.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Swift · iOS</text>
+      <rect x="121.0" y="150" width="118" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="180.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Pyodide · Mol*</text>
+      <rect x="246.0" y="150" width="104" height="32" rx="16" fill="#FFF0F1" stroke="#F8C2C7" stroke-width="1"/>
+      <text x="298.0" y="170.5" text-anchor="middle" class="text" font-size="13" font-weight="600" fill="#AD0011">Streamlit</text>
   </g>
 </svg>

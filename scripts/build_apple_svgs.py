@@ -328,7 +328,7 @@ def build_impact_bento(t: dict, mode: str) -> str:
         ("SCHOLARSHIP", "6,560", "+", "Citations · 89 Q1", "h-index 49 · i10 105", t["blue"], t["blue_ink"], "e-lead"),
         ("ALCHEMISTRY '27", "#1", " Indep.", "2nd Overall · RBFE", "OpenFE τ=0.48 · ρ=0.66", t["amber_bar"], t["amber_ink"], "e-sup1"),
         ("ACTIVE LEARNING", "2.5B", "+", "Molecules · Phase II", "DoD/DARPA · -60% lab", t["purple"], t["purple_ink"], "e-sup2"),
-        ("AGENTIC BIO-AI", "2,000", "+", "Bio-Agent Skills", "15 PandaVerse · Evals", t["green"], t["green_ink"], "e-sup3"),
+        ("AGENTIC BIO-AI", "2,000", "+", "Bio-Agent Skills", "25+ OSS · Rust & Py", t["green"], t["green_ink"], "e-sup3"),
         ("TRANSLATION", "$8M", "+", "Funding & 1 Patent", "US20250339544A1", t["rose"], t["rose_ink"], "e-sup4"),
     ]
     blocks = []
@@ -510,9 +510,9 @@ def build_pipeline(t: dict, mode: str) -> str:
     stages = [
         ("01", "OMICS", "Targets & Cell", ["CRISPRi Perturbation", "scRNA & Spatial", "WES/WGS · Biomarkers"], t["blue"], t["blue_soft"], t["blue_border"], t["blue_ink"]),
         ("02", "GEN-AI", "Foundation ML", ["AlphaFold3 · Boltz-2", "SE(3) GNNs · RFdiff", "PyTorch · JAX · NeMo"], t["purple"], t["purple_soft"], t["purple_border"], t["purple_ink"]),
-        ("03", "PHYSICS", "Docking & FEP", ["PandaDock · AutoDock", "OpenFE · PMX · MD", "MLIPs · Psi4 · DFT"], t["green"], t["green_soft"], t["green_border"], t["green_ink"]),
-        ("04", "AGENTS", "Agentic Evals", ["Biomni + Antigravity", "AutoHarness Eval Loop", "Graph RAG · MCP"], t["amber_bar"], t["amber_soft"], t["amber_border"], t["amber_ink"]),
-        ("05", "CLINIC", "Translation", ["2.5B+ Screened", "Phase II Trials", "PandaVerse Open Tools"], t["rose"], t["rose_soft"], t["rose_border"], t["rose_ink"]),
+        ("03", "PHYSICS", "Docking & FEP", ["PandaDock · PandaROCS", "RustFEP · OpenFE · MD", "Kekulé · RustWater · QM"], t["green"], t["green_soft"], t["green_border"], t["green_ink"]),
+        ("04", "AGENTS", "Agentic Evals", ["Biomni + Antigravity", "AutoHarness Eval Loop", "PandaRAG · MCP Tools"], t["amber_bar"], t["amber_soft"], t["amber_border"], t["amber_ink"]),
+        ("05", "CLINIC", "Translation", ["2.5B+ Screened", "Phase II Trials", "25+ Open-Source Tools"], t["rose"], t["rose_soft"], t["rose_border"], t["rose_ink"]),
     ]
     cards = []
     for i, (num, tag, title, bullets, accent, soft, sborder, ink_acc) in enumerate(stages):
@@ -630,8 +630,8 @@ def build_skills(t: dict, mode: str) -> str:
             "Docking, Alchemical FEP & QM",
             t["green"], t["green_soft"], t["green_border"], t["green_ink"],
             [
-                [("PandaDock", 104), ("OpenFE · PMX", 118), ("GROMACS", 96)],
-                [("AutoDock · Glide", 138), ("MLIPs · SO3krates", 184)],
+                [("PandaDock", 96), ("RustFEP · OpenFE", 136), ("GROMACS", 88)],
+                [("Kekulé · RustWater", 148), ("PandaROCS · MLIPs", 174)],
                 [("Psi4 · xTB · SAPT0", 148), ("VASP · SIESTA", 112), ("RDKit", 58)],
             ],
         ),
@@ -657,9 +657,9 @@ def build_skills(t: dict, mode: str) -> str:
             "Scientific Apps & Full-Stack",
             t["rose"], t["rose_soft"], t["rose_border"], t["rose_ink"],
             [
-                [("Python · R", 96), ("FastAPI", 82), ("Next.js · React", 140)],
-                [("TypeScript", 102), ("Three.js · Mol*", 126), ("Marimo", 90)],
-                [("Streamlit · Plotly", 140), ("Jupyter · Bash", 116), ("Nsight", 62)],
+                [("Rust · WASM", 104), ("Python · R", 94), ("TypeScript", 120)],
+                [("Next.js · React", 124), ("WebGL · Three.js", 128), ("FastAPI", 68)],
+                [("Swift · iOS", 96), ("Pyodide · Mol*", 118), ("Streamlit", 104)],
             ],
         ),
     ]

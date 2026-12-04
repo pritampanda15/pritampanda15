@@ -87,9 +87,9 @@
     <text x="192" y="32" text-anchor="end" class="text" font-size="11.5" font-weight="700" fill="#6E6E73" letter-spacing="0.06em">PHYSICS</text>
     <text x="16" y="68" class="display" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.25">Docking &amp; FEP</text>
     <line x1="16" y1="82" x2="192" y2="82" stroke="#E5E5EA" stroke-width="1"/>
-    <text x="16" y="108" class="text" font-size="13.5" fill="#424245">· PandaDock · AutoDock</text>
-    <text x="16" y="134" class="text" font-size="13.5" fill="#424245">· OpenFE · PMX · MD</text>
-    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· MLIPs · Psi4 · DFT</text>
+    <text x="16" y="108" class="text" font-size="13.5" fill="#424245">· PandaDock · PandaROCS</text>
+    <text x="16" y="134" class="text" font-size="13.5" fill="#424245">· RustFEP · OpenFE · MD</text>
+    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· Kekulé · RustWater · QM</text>
   </g>
   <g transform="translate(732, 56)">
     <rect x="0" y="0" width="208" height="184" rx="18" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="1" filter="url(#cardShadow)"/>
@@ -100,7 +100,7 @@
     <line x1="16" y1="82" x2="192" y2="82" stroke="#E5E5EA" stroke-width="1"/>
     <text x="16" y="108" class="text" font-size="13.5" fill="#424245">· Biomni + Antigravity</text>
     <text x="16" y="134" class="text" font-size="13.5" fill="#424245">· AutoHarness Eval Loop</text>
-    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· Graph RAG · MCP</text>
+    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· PandaRAG · MCP Tools</text>
   </g>
   <g transform="translate(968, 56)">
     <rect x="0" y="0" width="208" height="184" rx="18" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="1" filter="url(#cardShadow)"/>
@@ -111,7 +111,7 @@
     <line x1="16" y1="82" x2="192" y2="82" stroke="#E5E5EA" stroke-width="1"/>
     <text x="16" y="108" class="text" font-size="13.5" fill="#424245">· 2.5B+ Screened</text>
     <text x="16" y="134" class="text" font-size="13.5" fill="#424245">· Phase II Trials</text>
-    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· PandaVerse Open Tools</text>
+    <text x="16" y="160" class="text" font-size="13.5" fill="#424245">· 25+ Open-Source Tools</text>
   </g>
 
   <!-- Closed-Loop Feedback Curve Returning from Stage 5 -> Stage 1 -->
