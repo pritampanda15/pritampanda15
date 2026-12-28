@@ -430,6 +430,16 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
 <table>
   <tr>
     <td width="25%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=LgqDSZAf8jg"><img src="https://i.ytimg.com/vi/LgqDSZAf8jg/mqdefault.jpg" alt="Modern alchemy, but it&#x27;s physics ⚗️FEP turns one drug into an…" width="100%"/></a><br/>
+      <a href="https://www.youtube.com/watch?v=LgqDSZAf8jg"><sub><b>Modern alchemy, but it&#x27;s physics ⚗️FEP turns one drug into an…</b></sub></a><br/>
+      <sub>2026-12-28</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=M3NXcYOI_Qc"><img src="https://i.ytimg.com/vi/M3NXcYOI_Qc/mqdefault.jpg" alt="Drug Discovery Song 🎧" width="100%"/></a><br/>
+      <a href="https://www.youtube.com/watch?v=M3NXcYOI_Qc"><sub><b>Drug Discovery Song 🎧</b></sub></a><br/>
+      <sub>2026-12-27</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=sulPb1lpuXE"><img src="https://i.ytimg.com/vi/sulPb1lpuXE/mqdefault.jpg" alt="Seqcore: High-performance biological sequence analysis librar…" width="100%"/></a><br/>
       <a href="https://www.youtube.com/watch?v=sulPb1lpuXE"><sub><b>Seqcore: High-performance biological sequence analysis librar…</b></sub></a><br/>
       <sub>2026-08-27</sub>
@@ -438,16 +448,6 @@ I’m an **AI for Science & Computational Drug Discovery Scientist** at **Stanfo
       <a href="https://www.youtube.com/watch?v=QtHLpzLey7A"><img src="https://i.ytimg.com/vi/QtHLpzLey7A/mqdefault.jpg" alt="Nanoparticle Docking using AutoDock4 | Case Study: Gold Nanop…" width="100%"/></a><br/>
       <a href="https://www.youtube.com/watch?v=QtHLpzLey7A"><sub><b>Nanoparticle Docking using AutoDock4 | Case Study: Gold Nanop…</b></sub></a><br/>
       <sub>2026-01-29</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=bTBwDPKn2uE"><img src="https://i.ytimg.com/vi/bTBwDPKn2uE/mqdefault.jpg" alt="Please visit my GitHub https://github.com/pritampanda15/AI-gl…" width="100%"/></a><br/>
-      <a href="https://www.youtube.com/watch?v=bTBwDPKn2uE"><sub><b>Please visit my GitHub https://github.com/pritampanda15/AI-gl…</b></sub></a><br/>
-      <sub>2025-12-28</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=tVafC_jy8yA"><img src="https://i.ytimg.com/vi/tVafC_jy8yA/mqdefault.jpg" alt="AI / LLM / RAG / ML in healthcare coming soon" width="100%"/></a><br/>
-      <a href="https://www.youtube.com/watch?v=tVafC_jy8yA"><sub><b>AI / LLM / RAG / ML in healthcare coming soon</b></sub></a><br/>
-      <sub>2025-12-06</sub>
     </td>
   </tr>
 </table>
